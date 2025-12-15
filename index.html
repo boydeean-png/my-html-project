@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Посилання та кнопки за допомогою CSS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {font-family: Arial, sans-serif; background:#f4f6f8; margin:0; color:#222;}
+    header {background:#1e293b; color:#fff; padding:20px; text-align:center;}
+    nav {background:#334155; padding:10px; text-align:center; position:sticky; top:0;}
+    nav a {color:#fff; margin:0 10px; text-decoration:none; font-weight:bold;}
+    nav a:hover {text-decoration:underline;}
+    section {max-width:900px; margin:20px auto; background:#fff; padding:20px; border-radius:8px;}
+    .btn-custom {display:inline-block; padding:12px 20px; background:linear-gradient(135deg,#2563eb,#1d4ed8); color:#fff; border-radius:8px; text-decoration:none; font-weight:bold; transition: transform 0.2s, box-shadow 0.2s;}
+    .btn-custom:hover {transform: translateY(-2px); box-shadow: 0 6px 15px rgba(0,0,0,0.2);}
+    .btn-generator {background:#22c55e; color:#fff; padding:14px 28px; border-radius:28px; text-decoration:none; margin-left:10px;}
+    .btn-generator:hover {background:#16a34a;}
+    .btn-js {padding:12px 20px; background:#f97316; color:#fff; border:none; border-radius:6px; cursor:pointer;}
+    footer {background:#1e293b; color:#fff; text-align:center; padding:15px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Посилання та кнопки за допомогою CSS</h1>
+</header>
+
+<nav>
+  <a href="#intro">Вступ</a>
+  <a href="#buttons">Кнопки</a>
+  <a href="#js">JavaScript</a>
+  <a href="works.html">Попередні роботи</a>
+</nav>
+
+<section id="intro">
+  <h2>Вступ</h2>
+  <p>Приклад великого HTML-документа з внутрішніми та зовнішніми посиланнями і кнопками.</p>
+</section>
+
+<section id="buttons">
+  <h2>Кнопки</h2>
+  <a class="btn-custom" href="work1.html">Самостійна кнопка</a>
+  <a class="btn-generator" href="work2.html">Кнопка з генератора</a>
+</section>
+
+<section id="js">
+  <h2>JavaScript</h2>
+  <button class="btn-js" onclick="showMessage()">Запустити JS</button>
+</section>
+
+<footer>
+  <p>Навчальна робота HTML + CSS + JavaScript</p>
+</footer>
+
+<script>
+function showMessage() {
+  alert("JavaScript-функція працює!");
+}
+</script>
+
+</body>
+</html>
